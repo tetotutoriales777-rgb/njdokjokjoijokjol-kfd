@@ -1,0 +1,26 @@
+name: CynthiStuff
+version: '${version}'
+main: com.cynthistuff.CynthiStuff
+api-version: '26.4'
+description: Misiones, avisos de totems y mensajes de entrada.
+
+commands:
+  misiones:
+    description: Abre el menu de misiones.
+    usage: /misiones
+    permission: cynthistuff.misiones
+  joinmsg:
+    description: Gestiona tu mensaje de entrada.
+    usage: /joinmsg [set <mensaje>|reset|toggle]
+    permission: cynthistuff.joinmsg
+  cynthistuff:
+    description: Informacion del plugin y recarga.
+    usage: /cynthistuff [reload]
+
+permissions:
+  cynthistuff.misiones:
+    default: true
+  cynthistuff.joinmsg:
+    default: true
+  cynthistuff.reload:
+    default: op

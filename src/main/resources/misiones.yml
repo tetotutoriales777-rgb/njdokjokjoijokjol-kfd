@@ -1,0 +1,226 @@
+# Misiones de CynthiStuff. Recarga con /cynthistuff reload
+# dificultad: facil, normal, media-dificil, dificil
+# tipo y objetivos:
+#   ROMPER    bloques (Material). Solo cuentan bloques naturales y cultivos maduros.
+#   MATAR     criaturas (EntityType)
+#   FABRICAR  objetos (Material)
+#   PESCAR    capturas con cana (sin objetivos)
+#   CAMINAR   bloques recorridos a pie (sin objetivos)
+#   EXPLORAR  biomas distintos; objetivos opcionales = biomas concretos
+# "cantidad" es la meta. "icono" es un Material.
+# Opcional por mision:
+#   recompensa: { objetos: ["EMERALD 3"] }
+# Las diarias salen solo de las "media-dificil" (hacen falta al menos 3).
+
+diarias:
+  lenador:
+    nombre: "Leñador"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [OAK_LOG, SPRUCE_LOG, BIRCH_LOG, JUNGLE_LOG, ACACIA_LOG, DARK_OAK_LOG, MANGROVE_LOG, CHERRY_LOG]
+    cantidad: 96
+    icono: OAK_LOG
+  picapedrero:
+    nombre: "Picapedrero"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [STONE, DEEPSLATE]
+    cantidad: 192
+    icono: STONE
+  carbonero:
+    nombre: "Carbonero"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [COAL_ORE, DEEPSLATE_COAL_ORE]
+    cantidad: 40
+    icono: COAL
+  granjero:
+    nombre: "Cosecha de trigo"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [WHEAT]
+    cantidad: 64
+    icono: WHEAT
+  cazazombis:
+    nombre: "Caza de zombis"
+    dificultad: media-dificil
+    tipo: MATAR
+    objetivos: [ZOMBIE, HUSK, DROWNED]
+    cantidad: 25
+    icono: ROTTEN_FLESH
+  cazaesqueletos:
+    nombre: "Caza de esqueletos"
+    dificultad: media-dificil
+    tipo: MATAR
+    objetivos: [SKELETON, STRAY, BOGGED]
+    cantidad: 22
+    icono: BONE
+  aracnofobia:
+    nombre: "Aracnofobia"
+    dificultad: media-dificil
+    tipo: MATAR
+    objetivos: [SPIDER, CAVE_SPIDER]
+    cantidad: 20
+    icono: STRING
+  panadero:
+    nombre: "Panadero"
+    dificultad: media-dificil
+    tipo: FABRICAR
+    objetivos: [BREAD]
+    cantidad: 32
+    icono: BREAD
+  iluminador:
+    nombre: "Iluminador"
+    dificultad: media-dificil
+    tipo: FABRICAR
+    objetivos: [TORCH]
+    cantidad: 128
+    icono: TORCH
+  pescador:
+    nombre: "Día de pesca"
+    dificultad: media-dificil
+    tipo: PESCAR
+    cantidad: 15
+    icono: FISHING_ROD
+  caminante:
+    nombre: "Caminante"
+    dificultad: media-dificil
+    tipo: CAMINAR
+    cantidad: 3500
+    icono: LEATHER_BOOTS
+  turista:
+    nombre: "Turista"
+    dificultad: media-dificil
+    tipo: EXPLORAR
+    cantidad: 5
+    icono: COMPASS
+  herrero:
+    nombre: "Buscador de hierro"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [IRON_ORE, DEEPSLATE_IRON_ORE]
+    cantidad: 32
+    icono: RAW_IRON
+  oro:
+    nombre: "Fiebre del oro"
+    dificultad: media-dificil
+    tipo: ROMPER
+    objetivos: [GOLD_ORE, DEEPSLATE_GOLD_ORE]
+    cantidad: 12
+    icono: RAW_GOLD
+  creepers:
+    nombre: "Desactivador"
+    dificultad: media-dificil
+    tipo: MATAR
+    objetivos: [CREEPER]
+    cantidad: 12
+    icono: GUNPOWDER
+  nocturno:
+    nombre: "Guardián nocturno"
+    dificultad: media-dificil
+    tipo: MATAR
+    objetivos: [ZOMBIE, SKELETON, SPIDER, CREEPER, WITCH]
+    cantidad: 40
+    icono: IRON_SWORD
+  ingeniero:
+    nombre: "Ingeniero"
+    dificultad: media-dificil
+    tipo: FABRICAR
+    objetivos: [PISTON]
+    cantidad: 12
+    icono: PISTON
+  expedicion:
+    nombre: "Expedición"
+    dificultad: media-dificil
+    tipo: EXPLORAR
+    cantidad: 6
+    icono: MAP
+  maraton:
+    nombre: "Maratón"
+    dificultad: media-dificil
+    tipo: CAMINAR
+    cantidad: 5000
+    icono: IRON_BOOTS
+
+generales:
+  primeros-pasos:
+    nombre: "Primeros pasos"
+    dificultad: facil
+    tipo: FABRICAR
+    objetivos: [CRAFTING_TABLE]
+    cantidad: 1
+    icono: CRAFTING_TABLE
+  primer-pan:
+    nombre: "Pan casero"
+    dificultad: facil
+    tipo: FABRICAR
+    objetivos: [BREAD]
+    cantidad: 10
+    icono: BREAD
+  bosque:
+    nombre: "Talador"
+    dificultad: facil
+    tipo: ROMPER
+    objetivos: [OAK_LOG, SPRUCE_LOG, BIRCH_LOG, JUNGLE_LOG, ACACIA_LOG, DARK_OAK_LOG, MANGROVE_LOG, CHERRY_LOG]
+    cantidad: 128
+    icono: OAK_SAPLING
+  pescador-experto:
+    nombre: "Pescador experto"
+    dificultad: normal
+    tipo: PESCAR
+    cantidad: 50
+    icono: COD
+  cazador:
+    nombre: "Cazador"
+    dificultad: normal
+    tipo: MATAR
+    objetivos: [ZOMBIE, SKELETON, SPIDER, CREEPER]
+    cantidad: 100
+    icono: BOW
+  faroles:
+    nombre: "Constructor de faroles"
+    dificultad: normal
+    tipo: FABRICAR
+    objetivos: [LANTERN]
+    cantidad: 24
+    icono: LANTERN
+  viajero:
+    nombre: "Viajero"
+    dificultad: normal
+    tipo: CAMINAR
+    cantidad: 20000
+    icono: SADDLE
+  cartografo:
+    nombre: "Cartógrafo"
+    dificultad: media-dificil
+    tipo: EXPLORAR
+    cantidad: 15
+    icono: FILLED_MAP
+  climas:
+    nombre: "Climas extremos"
+    dificultad: media-dificil
+    tipo: EXPLORAR
+    objetivos: [desert, jungle, snowy_plains, badlands, swamp]
+    cantidad: 5
+    icono: SPYGLASS
+  minero-diamante:
+    nombre: "Corazón de diamante"
+    dificultad: dificil
+    tipo: ROMPER
+    objetivos: [DIAMOND_ORE, DEEPSLATE_DIAMOND_ORE]
+    cantidad: 32
+    icono: DIAMOND
+  brujas:
+    nombre: "Cazabrujas"
+    dificultad: dificil
+    tipo: MATAR
+    objetivos: [WITCH]
+    cantidad: 20
+    icono: GLASS_BOTTLE
+  leyenda:
+    nombre: "Leyenda del Overworld"
+    dificultad: dificil
+    tipo: MATAR
+    objetivos: [ZOMBIE, SKELETON, SPIDER, CREEPER, WITCH, SLIME, PILLAGER]
+    cantidad: 1000
+    icono: DIAMOND_SWORD
